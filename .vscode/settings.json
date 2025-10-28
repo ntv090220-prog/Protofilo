@@ -1,0 +1,8 @@
+{
+  "editor.quickSuggestions": { "strings": true },
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "tailwindCSS.experimental.configFile": "D:/Portfolio/portfolio-vu-nguyen/tailwind.config.js"
+}

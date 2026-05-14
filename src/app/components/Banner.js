@@ -6,7 +6,7 @@ import LightRays from "./LightRays"
 
 const Banner = () => {
     return (
-        <section className="w-full h-[calc(100vh-var(--hd))] relative overflow-hidden mb-[var(--gap-2)]">
+        <section className="w-full h-[calc(100vh-var(--hd))] relative overflow-hidden mb-[var(--gap-4)] bg-[var(--background)]">
             <div className="absolute inset-0 w-full h-full">
                 <LightRays
                     raysOrigin="top-center"
@@ -24,8 +24,8 @@ const Banner = () => {
                 />
             </div>
             <div className="container h-full relative z-4">
-                <div className="flex -mx-[var(--d-wrap)] h-full">
-                    <div className="w-[calc(100%*7/12)] px-[var(--d-item)]">
+                <div className="flex d-wrap h-full">
+                    <div className="w-[calc(100%*7/12)] d-item">
                         <div className="flex flex-col h-full justify-center">
                             <div className="flex flex-col gap-y-[var(--gap-2)] justify-center">
                                 <div className="flex flex-col gap-y-[var(--gap-1)] justify-center">
@@ -47,17 +47,22 @@ const Banner = () => {
                                         repeat={Infinity}
                                         className="font-bold uppercase text-[2rem]"
                                     />
-                                    <p className="text-white font-medium text-[1.4rem]">
-                                        Motivated Front-End / WordPress Developer with strong expertise in HTML, CSS, JavaScript, React.js, Next.js, and WordPress. Experienced in building responsive, SEO-optimized, and user-friendly websites. Seeking to contribute to dynamic projects where I can apply my technical skills and grow into a full-stack developer.
+                                    <p className="text-white font-medium text-[1.6rem]">
+                                        Front-End / WordPress Developer with experience in developing responsive, SEO-optimized, and user-friendly
+
+                                        web applications using React.js, Next.js, JavaScript, and WordPress. Passionate about building modern UI/UX sys-
+                                        tems, optimizing website performance, and maintaining stable production environments. Seeking opportunities
+
+                                        to contribute technical expertise while expanding knowledge in Full-Stack Development and system operations.
                                     </p>
                                 </div>
-                                <Link target="_blank" href="https://drive.google.com/file/d/1APGL74s-VOnVIFVf7phOcHE58iWx0Whi/view?usp=sharing" className="btn my-auto">
+                                <Link target="_blank" href="https://drive.google.com/file/d/1AVXZ_D7EkioBdTSNbV8x1pcOZqDL7YbK/view?usp=sharing" className="btn my-auto">
                                     <span className="btn-text">Open CV</span>
                                 </Link>
                             </div>
                         </div>
                     </div>
-                    <div className="w-full flex-1 px-[var(--d-item)]">
+                    <div className="w-full flex-1 d-item">
                         <div className="relative">
                             <Lanyard position={[0, 0, 13]} gravity={[0, -50, 0]} transparent={true} />
                         </div>

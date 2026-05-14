@@ -3,7 +3,7 @@ import Link from "next/link"
 
 const Header = () => {
     return (
-        <header className="h-[var(--hd)] fixed w-full top-0 left-0 z-10 bg-black" >
+        <header className="h-[var(--hd)] fixed w-full top-0 left-0 z-10 bg-[#05070F]/50 backdrop-blur-lg" >
             <span className="absolute w-full h-[0.1rem] bg-gra block bottom-0 left-0 z-20"></span>
             <div className="container h-full">
                 <div className="flex h-full gap-[var(--gap-2)] justify-between">

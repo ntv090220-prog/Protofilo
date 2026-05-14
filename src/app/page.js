@@ -3,8 +3,9 @@ import { useEffect, useState } from "react";
 import PortfolioPage from "./(pages)/portfolio/page";
 import LoadPage from "./components/LoadPage";
 import useStore from "./zustand/Store";
+import dynamic from "next/dynamic";
 
-
+// const dynamic = dynamic
 
 export default function Home() {
 

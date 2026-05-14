@@ -1,5 +1,6 @@
-import {Bitcount_Prop_Single, Inter, Montserrat } from "next/font/google";
+import { Bitcount_Prop_Single, Inter, Montserrat } from "next/font/google";
 import "./globals.scss";
+import AOSProvider from "./components/AOSProvider";
 
 
 const inter = Inter({
@@ -32,9 +33,9 @@ export default function RootLayout({ children }) {
         className={`${inter.variable} ${montserrat.variable} ${bitcount.variable} antialiased `}
         suppressHydrationWarning={true}
       >
-       
+
         <main className="pt-[var(--hd)]">
-        {children}
+          <AOSProvider>{children}</AOSProvider>
         </main>
       </body>
     </html>

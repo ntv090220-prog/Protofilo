@@ -1,10 +1,9 @@
 "use client";
 
 import { DotLottieReact } from "@lottiefiles/dotlottie-react";
-import { useState } from "react";
-import Galaxy from "./Galaxy";
 import { TypeAnimation } from "react-type-animation";
 import useStore from "../zustand/Store";
+import Galaxy from "./Galaxy";
 
 
 

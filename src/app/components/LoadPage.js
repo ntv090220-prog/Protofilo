@@ -13,12 +13,13 @@ const LoadPage = () => {
 
 
     const handleView = () => {
+        
         handleActived(true)
     }
 
 
     return (
-        <div className={`fixed inset-0 z-100 w-full h-full bg-black loadpage ${actived ? "end" : ""}`}>
+        <div className={`fixed inset-0 z-[1000] w-full h-full bg-black loadpage ${actived ? "end" : ""}`}>
             <Galaxy
                 mouseRepulsion={false}
                 mouseInteraction={false}
@@ -27,6 +28,7 @@ const LoadPage = () => {
                 saturation={0.8}
                 hueShift={150}
                 speed={1}
+                
             />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center z-100 flex-col sm:gap-y-[var(--gap-6)] gap-y-[var(--gap-4)] w-full px-[1.6rem]">
                 <div className={`${actived ? "opacity-0" : ""}`}>

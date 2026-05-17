@@ -20,7 +20,31 @@
   --font-montserrat: var(--font-montserrat);
   --font-inter: var(--font-inter);
   --font-bitcount: var(--font-bitcount);
+
+  @media screen and (max-width: 1024px) {
+    --gap-4: 2.4rem;
+    --gap-8: 4.4rem;
+    --hd: 8rem;
+  }
+
+
+  @media screen and (max-width: 640px) {
+    --gap-4: 2rem;
+    --gap-8: 4rem;
+
+  }
+
+
+  @media screen and (max-width: 460px) {
+    --gap-4: 1.6rem;
+    --gap-8: 3.2rem;
+
+  }
+
+
+
 }
+
 
 html {
   font-size: 10px;
@@ -59,10 +83,6 @@ html {
 
 
 body {
-  // background: linear-gradient(135deg,
-  //     #0b1324 0%,
-  //     #0f1b3d 45%,
-  //     #05070f 100%);
   background: var(--background);
   color: var(--cl-pri);
   font-family: var(--font-inter);
@@ -81,7 +101,7 @@ body {
 
 
 .cl-text-gra {
-  background: linear-gradient(60deg, #00eaff, #ff00ff);
+  background: linear-gradient(45deg, #00eaff, #ff00ff);
   background-size: 100% 100%;
   background-repeat: no-repeat;
 
@@ -99,6 +119,8 @@ body {
 
 
 .link-nav {
+  position: relative;
+
   &::before {
     content: attr(data-label);
     background: linear-gradient(90deg, #00eaff, #ff00ff);
@@ -158,7 +180,25 @@ body {
       }
     }
   }
+
+
+  &.actived {
+    &::before {
+      transform: rotateX(90deg);
+      opacity: 0;
+
+    }
+
+    &::after {
+      transform: rotateX(0deg);
+      opacity: 1;
+    }
+  }
+
 }
+
+
+
 
 
 .btn {
@@ -189,18 +229,40 @@ body {
     font-weight: 700;
     text-transform: uppercase;
     transition: 0s ease;
+    white-space: nowrap;
 
     @media screen and (max-width: 600px) {
       font-size: 1.6rem;
     }
+
+    @media screen and (max-width: 500px) {
+      font-size: 1.4rem;
+    }
   }
 
   &.custom {
-    border-radius: 0;
+   
+
+
+    &.active {
+      &::before {
+        background: linear-gradient(90deg, #00eaff, #ff00ff);
+
+      }
+
+      .btn-text {
+        background: none !important;
+        -webkit-background-clip: unset;
+        -webkit-text-fill-color: #ffffff;
+        color: #ffffff;
+
+
+      }
+    }
 
     &::before {
       width: 99%;
-      border-radius: 0;
+     
     }
 
     &:hover {
@@ -444,4 +506,33 @@ body {
   overflow: visible !important;
 }
 
+@keyframes xoayTron {
+  0% {
+    transform: translate(-50%, -50%) rotate(0);
+  }
 
+  50% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) rotate(0);
+  }
+}
+
+
+.profile {
+
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 200%;
+    height: 200%;
+    background: var(--cl-gra);
+    animation: xoayTron 5s linear infinite;
+  }
+}

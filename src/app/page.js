@@ -1,38 +1,39 @@
 "use client";
+
 import { useEffect, useState } from "react";
-import PortfolioPage from "./(pages)/portfolio/page";
-import LoadPage from "./components/LoadPage";
-import useStore from "./zustand/Store";
 import dynamic from "next/dynamic";
 
-// const dynamic = dynamic
+import PortfolioPage from "./(pages)/portfolio/page";
+
+const LoadPage = dynamic(
+  () => import("@/app/components/LoadPage"),
+  {
+    ssr: false,
+  }
+);
 
 export default function Home() {
-
-  const actived = useStore((state) => (state.actived));
-  const [show, setShow] = useState(true)
-
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (actived) {
-      const timer = setTimeout(() => {
-        setShow(false)
-      }, 2500)
-      // 2500
-      return () => clearTimeout(timer)
+
+    const loaded = localStorage.getItem("loading");
+
+    if (loaded) {
+      setLoading(false);
+      return;
     }
 
-  }, [actived])
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 4000);
+
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
-      {
-        show 
-        ?
-        <LoadPage />
-        :
-        <PortfolioPage />
-      }
+      {loading ? <LoadPage /> : <PortfolioPage />}
     </>
   );
 }

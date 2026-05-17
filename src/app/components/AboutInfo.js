@@ -47,13 +47,13 @@ const AboutInfo = () => {
 
 
     return (
-        <section className="py-[var(--gap-4)]">
+        <section id="about" className="py-[var(--gap-4)] scroll-mt-[var(--hd)]">
             <div className="container">
-                <div className="d-wrap">
+                <div className="d-wrap lg:flex-row flex-col gap-y-[var(--gap-4)]">
                     <div className="d-item w-full flex-1">
                         <div className="flex flex-col gap-y-[var(--gap-1)] sticky top-[calc(var(--hd)+4rem)]">
                             <div className="flex">
-                                <h2 className="text-[5rem] font-extrabold cl-text-gra uppercase">
+                                <h2 className="lg:text-[5rem] md:text-[4rem]  text-[3rem] font-extrabold cl-text-gra uppercase">
                                     About me
                                 </h2>
                             </div>
@@ -62,15 +62,15 @@ const AboutInfo = () => {
                             </p>
                         </div>
                     </div>
-                    <div className="d-item w-[60%]">
+                    <div className="d-item lg:w-[60%] w-full">
                         <ul className="flex flex-col gap-y-[var(--gap-2)]">
                             {
                                 listInfos.map((listInfo, index) => {
                                     return (
                                         <li key={index} className=" rounded-[2rem] p-[0.2rem]  sticky top-[calc(var(--hd)+var(--gap-4))] z-1 relative aboutInfoItem">
-                                            <div className="p-[3.2rem] flex flex-col gap-y-[var(--gap-1)] bg-[#05070F]/80 backdrop-blur-lg rounded-[2rem] overflow-hidden">
+                                            <div className="lg:p-[3.2rem] md:p-[2.8rem] p-[2.4rem] flex flex-col gap-y-[var(--gap-1)] bg-[#05070F]/80 backdrop-blur-lg rounded-[2rem] overflow-hidden">
                                                 <div className="flex flex-col gap-y-[1.4rem]">
-                                                    <span className="max-w-[24rem] w-full h-auto block flex-shrink-0 relative">
+                                                    <span className="md:max-w-[24rem] max-w-[16rem] w-full h-auto block flex-shrink-0 relative">
                                                         <Image unoptimized priority width={40} height={40} src={listInfo.image} alt="logo-company" className="object-cover w-full! h-full!" />
                                                     </span>
                                                     <div className="flex flex-col gap-y-[0.4rem]">

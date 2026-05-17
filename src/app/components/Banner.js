@@ -6,7 +6,7 @@ import LightRays from "./LightRays"
 
 const Banner = () => {
     return (
-        <section className="w-full h-[calc(100vh-var(--hd))] relative overflow-hidden mb-[var(--gap-4)] bg-[var(--background)]">
+        <section id="home" className="w-full h-[calc(100vh-var(--hd))]lg: relative overflow-hidden mb-[var(--gap-4)] bg-[var(--background)] scroll-mt-[var(--hd)]">
             <div className="absolute inset-0 w-full h-full">
                 <LightRays
                     raysOrigin="top-center"
@@ -24,12 +24,12 @@ const Banner = () => {
                 />
             </div>
             <div className="container h-full relative z-4">
-                <div className="flex d-wrap h-full">
-                    <div className="w-[calc(100%*7/12)] d-item">
+                <div className="flex d-wrap h-full lg:flex-row flex-col-reverse">
+                    <div className="lg:w-[calc(100%*7/12)] w-full d-item">
                         <div className="flex flex-col h-full justify-center">
                             <div className="flex flex-col gap-y-[var(--gap-2)] justify-center">
                                 <div className="flex flex-col gap-y-[var(--gap-1)] justify-center">
-                                    <h2 className="text-[5rem] font-bold uppercase">
+                                    <h2 className="lg:text-[5rem] md:text-[4rem]  text-[3rem] font-bold uppercase">
                                         Hi, I&apos;m Vu Nguyen
                                         <br />
                                         <p className="cl-text-gra font-extrabold">Frontend Developer</p>

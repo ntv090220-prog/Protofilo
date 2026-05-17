@@ -1,10 +1,20 @@
-const { create } = require("zustand");
+import { create } from "zustand";
+import { persist } from "zustand/middleware";
 
-const useStore = create((set)=>(
-    {
-        actived:false,
-        handleActived:(value)=>set({actived:true})
-    }
-))
+const useStore = create(
+    persist(
+        (set) => ({
+            actived: false,
+
+            handleActived: (value) =>
+                set({
+                    actived: value,
+                }),
+        }),
+        {
+            name: "loading", 
+        }
+    )
+);
 
 export default useStore;

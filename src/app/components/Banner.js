@@ -57,7 +57,7 @@ const Banner = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="w-full flex-1 d-item lg:flex hidden">
+                    <div className="w-full flex-1 d-item lg:block hidden">
                         <div className="relative">
                             <Lanyard position={[0, 0, 13]} gravity={[0, -50, 0]} transparent={true} />
                         </div>

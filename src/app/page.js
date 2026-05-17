@@ -27,7 +27,7 @@ export default function Home() {
     if (actived) {
       const timer = setTimeout(() => {
         setLoading(false);
-      }, 3000);
+      }, 2500);
 
       return () => clearTimeout(timer);
     }

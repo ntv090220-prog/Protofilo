@@ -6,7 +6,7 @@ import LightRays from "./LightRays"
 
 const Banner = () => {
     return (
-        <section id="home" className="w-full h-[calc(100vh-var(--hd))]lg: relative overflow-hidden mb-[var(--gap-4)] bg-[var(--background)] scroll-mt-[var(--hd)]">
+        <section id="home" className="w-full h-[calc(100vh-var(--hd))]lg: relative overflow-hidden lg:mb-[var(--gap-4)] mb-0 lg:py-0 py-[var(--gap-8)] bg-[var(--background)] scroll-mt-[var(--hd)]">
             <div className="absolute inset-0 w-full h-full">
                 <LightRays
                     raysOrigin="top-center"
@@ -48,12 +48,7 @@ const Banner = () => {
                                         className="font-bold uppercase text-[2rem]"
                                     />
                                     <p className="text-white font-medium text-[1.6rem]">
-                                        Front-End / WordPress Developer with experience in developing responsive, SEO-optimized, and user-friendly
-
-                                        web applications using React.js, Next.js, JavaScript, and WordPress. Passionate about building modern UI/UX sys-
-                                        tems, optimizing website performance, and maintaining stable production environments. Seeking opportunities
-
-                                        to contribute technical expertise while expanding knowledge in Full-Stack Development and system operations.
+                                        Front-End / WordPress Developer with experience in developing responsive, SEO-optimized, and user-friendly web applications using React.js, Next.js, JavaScript, and WordPress. Passionate about building modern UI/UX systems, optimizing website performance, and maintaining stable production environments. Seeking opportunities to contribute technical expertise while expanding knowledge in Full-Stack Development and system operations.
                                     </p>
                                 </div>
                                 <Link target="_blank" href="https://drive.google.com/file/d/1AVXZ_D7EkioBdTSNbV8x1pcOZqDL7YbK/view?usp=sharing" className="btn my-auto">
@@ -62,7 +57,7 @@ const Banner = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="w-full flex-1 d-item">
+                    <div className="w-full flex-1 d-item lg:flex hidden">
                         <div className="relative">
                             <Lanyard position={[0, 0, 13]} gravity={[0, -50, 0]} transparent={true} />
                         </div>

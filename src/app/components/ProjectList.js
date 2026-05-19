@@ -37,7 +37,7 @@ const ProjectList = () => {
                 <div className="flex flex-col gap-y-[var(--gap-4)]">
                     <div className="flex flex-col gap-y-[var(--gap-1)]">
                         <div className="flex">
-                            <h2 className="lg:text-[5rem] md:text-[4rem]  text-[3rem] font-extrabold cl-text-gra uppercase">
+                            <h2 className="lg:text-[4.5rem] md:text-[4rem]  text-[3rem] font-extrabold cl-text-gra uppercase">
                                 Project
                             </h2>
                         </div>
@@ -47,13 +47,13 @@ const ProjectList = () => {
                     </div>
 
 
-                    <div className="flex gap-[var(--gap-1)] max-[400px]:flex-col">
-                        <button className={`btn w-1/2! max-[400px]:w-full! custom  ${activeProject === 0 ? 'active' : ''}`} onClick={() => handleActiveProject(0)}>
+                    <div className="flex gap-[var(--gap-1)] max-[460px]:flex-col">
+                        <button className={`btn w-1/2! max-[460px]:w-full! custom  ${activeProject === 0 ? 'active' : ''}`} onClick={() => handleActiveProject(0)}>
                             <div className="btn-text ">
                                 Company project
                             </div>
                         </button>
-                        <button className={`btn w-1/2! max-[400px]:w-full! custom  ${activeProject === 1 ? 'active' : ''}`} onClick={() => handleActiveProject(1)}>
+                        <button className={`btn w-1/2! max-[460px]:w-full! custom  ${activeProject === 1 ? 'active' : ''}`} onClick={() => handleActiveProject(1)}>
                             <div className="btn-text ">
                                 Personal project
                             </div>

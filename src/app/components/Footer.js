@@ -23,7 +23,7 @@ const Footer = () => {
             <span className="absolute w-full h-[0.1rem] bg-gra block top-0 left-0 z-20"></span>
             <div className="container">
                 <div className="flex items-center justify-between gap-x-[var(--gap-1)] sm:flex-row flex-col gap-y-[var(--gap-1)]">
-                    <p className='text-[1.6rem] cl-text-gra font-bold'>@2026 Vu Nguyen. All rights reserved.</p>
+                    <p className='text-[1.6rem] cl-text-gra font-bold sm:text-start text-center'>@2026 Vu Nguyen. All rights reserved.</p>
 
                     <ul className='flex items-center justify-center gap-x-[var(--gap-1)]'>
                         {

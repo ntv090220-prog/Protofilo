@@ -8,12 +8,12 @@ import Galaxy from "./Galaxy";
 
 
 const LoadPage = () => {
-    const actived = useStore((state)=>(state.actived));
-    const handleActived = useStore((state)=>(state.handleActived))
+    const actived = useStore((state) => (state.actived));
+    const handleActived = useStore((state) => (state.handleActived))
 
 
     const handleView = () => {
-        
+
         handleActived(true)
     }
 
@@ -22,13 +22,17 @@ const LoadPage = () => {
         <div className={`fixed inset-0 z-[1000] w-full h-full bg-black loadpage ${actived ? "end" : ""}`}>
             <Galaxy
                 mouseRepulsion={false}
-                mouseInteraction={false}
-                density={2}
-                glowIntensity={0.3}
-                saturation={0.8}
-                hueShift={150}
+                mouseInteraction
+                density={1}
+                glowIntensity={0.2}
+                saturation={0}
+                hueShift={0}
+                twinkleIntensity={0.5}
+                rotationSpeed={0}
+                repulsionStrength={0}
+                autoCenterRepulsion={0}
+                starSpeed={0.5}
                 speed={1}
-                
             />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center z-100 flex-col sm:gap-y-[var(--gap-6)] gap-y-[var(--gap-4)] w-full px-[1.6rem]">
                 <div className={`${actived ? "opacity-0" : ""}`}>
@@ -40,7 +44,7 @@ const LoadPage = () => {
                         wrapper="h1"
                         speed={15}
                         repeat={Infinity}
-                        className="cl-text-gra text-center font-normal  uppercase whitespace-nowrap [font-family:var(--font-bitcount)] leading-[1] text-[6vw]"
+                        className="cl-text-gra text-center font-normal  uppercase whitespace-nowrap [font-family:var(--font-orbitron)] leading-[1] text-[5vw]"
                     />
                 </div>
                 <div className="earth sm:w-[50rem] w-[45rem] sm:h-[50rem] h-[45rem] relative  ease-linear transition duration-500 ">

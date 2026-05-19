@@ -425,12 +425,12 @@ const ProfileCardComponent = ({
                     }}
                 />
             )}
-            <div ref={shellRef} className="relative z-[1] group">
+            <div ref={shellRef} className="relative z-[1] group h-full">
                 <section
-                    className="grid relative overflow-hidden backface-hidden w-full"
+                    className="grid relative overflow-hidden backface-hidden w-full h-full"
                     style={{
-                        height: '80svh',
-                        maxHeight: '540px',
+                        height: '100%',
+                        
                         aspectRatio: '0.718',
                         borderRadius: cardRadius,
                         backgroundBlendMode: 'color-dodge, normal, normal, normal',
@@ -563,7 +563,7 @@ const ProfileCardComponent = ({
                                 <h3
                                     className="font-semibold m-0"
                                     style={{
-                                        fontSize: 'min(5svh, 3em)',
+                                        fontSize: 'min(4svh, 3rem)',
                                         backgroundImage: 'linear-gradient(to bottom, #fff, #6f6fbe)',
                                         backgroundSize: '1em 1.5em',
                                         WebkitTextFillColor: 'transparent',

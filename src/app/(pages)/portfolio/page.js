@@ -18,7 +18,7 @@ const PortfolioPage = () => {
         if (actived) {
             const timer = setTimeout(() => {
                 setShow(false)
-            }, 300)
+            }, 200)
             return () => clearTimeout(timer)
         }
 

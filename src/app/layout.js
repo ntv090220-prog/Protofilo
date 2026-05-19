@@ -1,20 +1,12 @@
-import { Bitcount_Prop_Single, Inter, Montserrat } from "next/font/google";
+import { Inter, Montserrat, Orbitron } from "next/font/google";
 import "./globals.scss";
 import AOSProvider from "./components/AOSProvider";
 
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
 
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
-});
 
-const bitcount = Bitcount_Prop_Single({
-  variable: "--font-bitcount",
+const orbitron = Orbitron({
+  variable: "--font-orbitron",
   subsets: ["latin"],
 })
 
@@ -30,7 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} ${montserrat.variable} ${bitcount.variable} antialiased `}
+        className={`${orbitron.variable} antialiased `}
         suppressHydrationWarning={true}
       >
 

@@ -375,7 +375,7 @@ body {
     inset: 0;
     width: 100%;
     height: 100%;
-    background-position-x: -120%;
+    background-position-x: -100%;
     background-position-y: 50%;
     animation: xoayVong 300s linear infinite;
     z-index: 1;
@@ -401,7 +401,7 @@ body {
 
 @keyframes xoayVong {
   0% {
-    background-position-x: -120%;
+    background-position-x: -100%;
   }
 
   100% {

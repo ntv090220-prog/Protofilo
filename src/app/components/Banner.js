@@ -45,7 +45,7 @@ const Banner = () => {
                                         wrapper="h3"
                                         speed={5}
                                         repeat={Infinity}
-                                        className="font-bold uppercase text-[2rem]"
+                                        className="font-bold uppercase text-[1.8rem] whitespace-nowrap"
                                     />
                                     <p className="text-white font-medium text-[1.6rem]">
                                         Front-End / WordPress Developer with experience in developing responsive, SEO-optimized, and user-friendly web applications using React.js, Next.js, JavaScript, and WordPress. Passionate about building modern UI/UX systems, optimizing website performance, and maintaining stable production environments. Seeking opportunities to contribute technical expertise while expanding knowledge in Full-Stack Development and system operations.

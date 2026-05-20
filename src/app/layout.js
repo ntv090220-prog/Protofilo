@@ -13,8 +13,8 @@ const orbitron = Orbitron({
 
 
 export const metadata = {
-  title: "Portfolio - Vu Nguyen",
-  description: "Wellcome to my portfolio website Vu Nguyen Dev",
+  title: "Protofilo - Vu Nguyen",
+  description: "Wellcome to my Protofilo website Vu Nguyen Dev",
 };
 
 export default function RootLayout({ children }) {

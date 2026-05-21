@@ -85,7 +85,7 @@ const Skills = () => {
         <div>
             <div className="lg:flex-col justify-between flex gap-[var(--gap-2)] skills ">
                 <ProfileCard
-                    className="w-full! p-1 rounded-[3rem] overflow-hidden relative profile lg:hidden sm:block hidden flex-1 flex-shrink-0"
+                    className="w-full! p-1 rounded-[3rem] overflow-hidden relative profile lg:hidden sm:block hidden flex-1 flex-shrink-0 lg:pointer-events-auto pointer-events-none"
                     name="Vu Nguyen (Rio)"
                     title="Frontend Developer"
                     handle="rio"

@@ -133,7 +133,7 @@ const Info = () => {
                     </div>
                     <div className="d-item w-full flex-1 lg:block sm:hidden block">
                         <ProfileCard
-                            className="w-full! h-full p-1 rounded-[3rem] overflow-hidden relative profile"
+                            className="w-full! h-full p-1 rounded-[3rem] overflow-hidden relative profile lg:pointer-events-auto pointer-events-none"
                             name="Vu Nguyen (Rio)"
                             title="Frontend Developer"
                             handle="rio"

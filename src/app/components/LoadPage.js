@@ -38,7 +38,7 @@ const LoadPage = () => {
                 <div className={`${actived ? "opacity-0" : ""}`}>
                     <TypeAnimation
                         sequence={[
-                            "Welcome to my Protofilo", 5000,
+                            "Welcome to my Portfolio", 5000,
                         ]}
                         cursor={false}
                         wrapper="h1"

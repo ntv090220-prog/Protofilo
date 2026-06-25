@@ -51,7 +51,7 @@ const Banner = () => {
                                         Front-End / WordPress Developer with experience in developing responsive, SEO-optimized, and user-friendly web applications using React.js, Next.js, JavaScript, and WordPress. Passionate about building modern UI/UX systems, optimizing website performance, and maintaining stable production environments. Seeking opportunities to contribute technical expertise while expanding knowledge in Full-Stack Development and system operations.
                                     </p>
                                 </div>
-                                <Link target="_blank" href="https://drive.google.com/file/d/1czwRL0CJb7dNb4q-EkDIUBbWd35f4Tvm/view?usp=sharing" className="btn my-auto">
+                                <Link target="_blank" href="" className="btn my-auto">
                                     <span className="btn-text">Open CV</span>
                                 </Link>
                             </div>
